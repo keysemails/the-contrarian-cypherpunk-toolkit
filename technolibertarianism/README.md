@@ -27,6 +27,25 @@
 
 ---
 
+### essays on building century-lasting companies
+
+<br>
+
+
+* **[balaji on network states (2022)](https://thenetworkstate.com/)**
+* **[paul graham being heretic (2022)](https://www.paulgraham.com/heresy.html)**
+* **[curtis yarvin on oligarchy and the use of power (2021)](https://graymirror.substack.com/p/a-brief-explanation-of-the-cathedral?s=r)**
+* **[mike solana on an outlandish jump (2020)](https://www.piratewires.com/p/jump-23d06adb4cb7)**
+* **[slatestarcodex on right being left being right being left being right (2014)](https://slatestarcodex.com/2014/04/22/right-is-the-new-left/)**
+* **[cdixon on the idea maze (2013)](https://cdixon.org/2013/08/04/the-idea-maze)**
+* **[patrick collison on people quickly accomplishing ambitious things together (2013)](https://patrickcollison.com/fast)**
+* **[balaji on market research, wireframing, and design (2015)](https://spark-public.s3.amazonaws.com/startup/lecture_slides/lecture5-market-wireframing-design.pdf)**
+
+
+<br>
+
+---
+
 ### trump administration (2025-)
 
 <br>
